@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - FlightDesk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">FlightDesk</div>
+      <ul class="nav-links">
+        <li><a href="#">Destinations</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="hero">
+    <div class="hero-content">
+      <h1>
+        <span class="highlight">Join</span> <strong>FlightDesk Today</strong>
+      </h1>
+      <p>
+        Create your free account and get access to exclusive flight deals,
+        seamless booking options, and personalized travel experiences.
+      </p>
+
+      <!-- Signup Box -->
+      <div class="login-box signup-box">
+
+        <h2><strong>Create Account</strong></h2>
+        <form>
+          <input type="text" placeholder="Username" required />
+          <input type="email" placeholder="Email" required />
+          <input type="password" id="newPassword" placeholder="Password" required />
+          <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+
+          <label class="show-pass">
+            <input type="checkbox" id="showNewPass" />
+            <span>Show Passwords</span>
+          </label>
+
+  <button class="btn secondary" onclick="window.location.href='signup.html';">
+  Sign Up
+</button>
+        </form>
+
+        <!-- Link back to Login Page -->
+        <p class="muted link-row">
+          Already have an account? 
+          <a href="index.html" class="link">Login</a>
+        </p>
+
+        <!-- Fade animation loader -->
+        <div class="fade-loader">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

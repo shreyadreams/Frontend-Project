@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Booking Confirmation - FlightDesk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">FlightDesk</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="flight-listing.html">Flights</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container confirmation-page">
+    <div class="confirm-card fade-in">
+      <h3>Confirm your journey</h3>
+      <h2 class="big">Flight summary</h2>
+      <p class="muted">Departing February 25th, 2021</p>
+
+      <div class="flight-card compact">
+        <div class="airline-badge">🛫</div>
+        <div class="airline-middle">
+          <div class="airline-name">Hawaiian Airlines</div>
+          <div class="flight-code">FIG4312</div>
+        </div>
+        <div class="right-info">
+          <div class="duration">16h 45m (+1d)</div>
+          <div class="time-range">7:00 AM - 4:15 PM</div>
+        </div>
+      </div>
+
+      <div class="confirm-actions">
+        <button id="confirmBtn" class="btn large">Confirm</button>
+        <button id="cancelBtn" class="btn outline large">Cancel</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

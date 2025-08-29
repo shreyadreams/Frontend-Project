@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlightDesk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">FlightDesk</div>
+      <ul class="nav-links">
+        <li><a href="#">Destinations</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+          <li><a href="flight-listing.html">Flights</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="hero">
+    <div class="hero-content">
+      <h1>
+        <span class="highlight">FlightDesk</span> <strong>Welcomes You</strong>
+      </h1>
+      <p>
+        Find and book your next international flight with ease. Explore top
+        destinations, compare plans, and experience a seamless, stress-free
+        booking process—right from the start of your journey.
+      </p>
+
+      <!-- Login Box -->
+      <div class="login-box">
+        <h2><strong>Login to your account</strong></h2>
+        <form>
+          <input type="text" placeholder="Username" required />
+          <input type="password" id="password" placeholder="Password" required />
+
+          <label class="show-pass">
+            <input type="checkbox" id="showPass" />
+            <span>Show Password</span>
+          </label>
+
+          <button type="submit" class="btn" onclick="window.location.href='flight-listing.html'; return false;">
+  Login
+</button>
+
+        </form>
+
+        <!-- ✅ Link to Signup Page -->
+        <p class="muted link-row">
+          Don’t have an account? 
+          <a href="signup.html" class="link">Sign Up</a>
+        </p>
+
+        <!-- Fade animation loader -->
+        <div class="fade-loader">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

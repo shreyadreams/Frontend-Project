@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Booking - FlightDesk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">FlightDesk</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="flight-listing.html">Flights</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container booking-page">
+    <!-- top timeline / route -->
+    <section class="route-timeline">
+      <div class="route-item">
+        <div class="airport">SFO</div>
+        <div class="small">California, US</div>
+      </div>
+
+      <div class="route-sep">→</div>
+
+      <div class="route-item">
+        <div class="airport">NRT</div>
+        <div class="small">Tokyo, Japan</div>
+      </div>
+
+      <div class="date-pill">
+        <div class="date">Feb 25</div>
+        <div class="time">7:00 AM</div>
+      </div>
+
+      <div class="date-pill alt">
+        <div class="date">Mar 21</div>
+        <div class="time">12:15 PM</div>
+      </div>
+    </section>
+
+    <!-- main content area -->
+    <section class="booking-grid">
+      <div class="flight-card fade-slide">
+        <div class="airline-left">
+          <div class="airline-badge">🛫</div>
+        </div>
+        <div class="airline-middle">
+          <div class="airline-name">Hawaiian Airlines</div>
+          <div class="flight-code">FIG4312</div>
+        </div>
+        <div class="airline-right">
+          <div class="duration">16h 45m (+1d)</div>
+          <div class="time-range">7:00 AM - 4:15 PM</div>
+        </div>
+      </div>
+
+      <aside class="price-card fade-in-right">
+        <div class="price-row">
+          <div>Subtotal</div>
+          <div class="money">$503</div>
+        </div>
+        <div class="price-row">
+          <div>Taxes</div>
+          <div class="money">$121</div>
+        </div>
+        <hr />
+        <div class="price-row total">
+          <div>Total</div>
+          <div class="money">$624</div>
+        </div>
+
+        <button id="bookNow" class="btn large">Book</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

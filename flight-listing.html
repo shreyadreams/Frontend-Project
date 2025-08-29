@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight Listing - FlightDesk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="hero-bg">
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">FlightDesk</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- 🔍 Responsive Search Bar -->
+<div class="search-bar">
+  <input type="text" placeholder="✈️ Source">
+  <input type="text" placeholder="📍 Destination">
+  <input type="date">
+  <input type="number" placeholder="👥 No. of Seats">
+  <button class="search-btn">🔍 Search</button>
+</div>
+
+
+
+  <!-- Flight Table -->
+  <main class="flight-table card purple-card">
+    <h2 class="fade-in">Available Flights</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Flight Name</th>
+          <th>Source</th>
+          <th>Destination</th>
+          <th>Seats Available</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="row-animate">
+          <td>Air India</td>
+          <td>Ahmedabad</td>
+          <td>Indore</td>
+          <td>55</td>
+          <td><button class="book-btn">Book Now</button></td>
+        </tr>
+        <tr class="row-animate">
+          <td>IndiGo</td>
+          <td>Delhi</td>
+          <td>Mumbai</td>
+          <td>72</td>
+          <td><button class="book-btn">Book Now</button></td>
+        </tr>
+        <tr class="row-animate">
+          <td>SpiceJet</td>
+          <td>Bangalore</td>
+          <td>Chennai</td>
+          <td>43</td>
+          <td><button class="book-btn">Book Now</button></td>
+        </tr>
+        <tr class="row-animate">
+          <td>Vistara</td>
+          <td>Kolkata</td>
+          <td>Hyderabad</td>
+          <td>88</td>
+          <td><button class="book-btn">Book Now</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
